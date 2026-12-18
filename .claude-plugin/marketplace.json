@@ -1,0 +1,17 @@
+{
+  "name": "mentoring-sessions-marketplace",
+  "owner": { "name": "Nadya" },
+  "metadata": {
+    "description": "Claude plugin for 1:1 mentorship sessions that prepare job seekers for interviews."
+  },
+  "plugins": [
+    {
+      "name": "mentoring-sessions",
+      "source": "./plugins/mentoring-sessions",
+      "description": "Mentorship-session toolkit for preparing job seekers for interviews: CV review, LinkedIn review, company and role prep brief, mock interview script and mock interview feedback.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["mentorship", "career coaching", "cv review", "mock interview", "interview prep", "linkedin"]
+    }
+  ]
+}
