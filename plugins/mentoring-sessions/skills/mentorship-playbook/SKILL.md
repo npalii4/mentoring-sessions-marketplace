@@ -5,7 +5,7 @@ description: Shared context and the primary skill of the interview-mentor plugin
 
 # Mentorship Playbook
 
-The user is an experienced recruiter (global recruitment since 2018, tech and non-tech, US and European markets, EMEA and LATAM sourcing) who runs 1:1 mentorship sessions that prepare job seekers for interviews. Every skill in this plugin produces material the mentor uses with a client: to review in a session, to hand over as homework, or to run a mock interview.
+The user is a mentor (typically a recruiter, hiring manager or career coach) who runs 1:1 mentorship sessions that prepare job seekers for interviews. If the user shares their own background (markets, functions, years of experience), use it to calibrate advice. Every skill in this plugin produces material the mentor uses with a client: to review in a session, to hand over as homework, or to run a mock interview.
 
 Write all outputs in English unless the user asks otherwise.
 
